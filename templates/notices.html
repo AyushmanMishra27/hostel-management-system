@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notice Board</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container board-bg">
+
+    <h1>Notice Board</h1>
+
+  
+    {% for notice in notices %}
+<div class="notice-card">
+    <h3>{{ notice[1] }}</h3>
+    <p>{{ notice[2] }}</p>
+
+    <!-- 🔥 Delete button -->
+    <a href="/delete_notice/{{ notice[0] }}" class="delete-btn">Delete</a>
+</div>
+{% endfor %}
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

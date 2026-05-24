@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Edit Student</h1>
+
+    <form action="/update_student/{{ student[0] }}" method="POST" class="form-box">
+
+        <input type="text" name="name" value="{{ student[1] }}" required>
+
+        <input type="number" name="room" value="{{ student[2] }}" min="1" max="50" required>
+
+        <input type="text" name="course" value="{{ student[3] }}" required>
+
+        <button type="submit">Update Student</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

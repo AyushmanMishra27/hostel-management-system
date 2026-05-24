@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Dashboard</h1>
+
+    <div class="student-options">
+
+        <a href="/rooms" class="student-btn">Room Status</a>
+        <a href="/notices" class="student-btn">Notice Board</a>
+        <a href="/vote" class="student-btn">Food Poll</a>
+        <a href="/result" class="student-btn">Poll Result</a>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

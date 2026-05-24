@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Status</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Room Status</h1>
+
+    <div class="room-container">
+        {% for room in rooms %}
+            <div class="room {{ 'occupied' if room in occupied_rooms else 'free' }}">
+                {{ room }}
+            </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

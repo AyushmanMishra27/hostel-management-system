@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script>
+        function showAdmin() {
+            document.getElementById("adminForm").style.display = "block";
+        }
+    </script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Hostel Management System</h1>
+
+    <div class="login-buttons">
+    <button onclick="showAdmin()">Admin Login</button>
+    <a href="/student_dashboard">Student Login</a>
+</div>
+
+    <!-- Admin Form -->
+    <form id="adminForm" action="/admin_login" method="POST" style="display:none;">
+        <h3>Admin Login</h3>
+        <input type="text" name="username" placeholder="Username"><br>
+        <input type="password" name="password" placeholder="Password"><br>
+        <button type="submit">Login</button>
+    </form>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

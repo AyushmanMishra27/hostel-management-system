@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Vote for Food</h1>
+
+   <form action="/vote" method="POST" class="poll-grid">
+
+    <label class="option-box">
+        <span>{{ poll[1] }}</span>
+        <input type="radio" name="choice" value="1">
+    </label>
+
+    <label class="option-box">
+        <span>{{ poll[2] }}</span>
+        <input type="radio" name="choice" value="2">
+    </label>
+
+    <label class="option-box">
+        <span>{{ poll[3] }}</span>
+        <input type="radio" name="choice" value="3">
+    </label>
+
+    <label class="option-box">
+        <span>{{ poll[4] }}</span>
+        <input type="radio" name="choice" value="4">
+    </label>
+
+    <button type="submit">Vote</button>
+
+</form>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

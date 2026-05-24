@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="dashboard-grid">
+
+        <a href="/add_student" class="dash-card">➕ Add Student</a>
+        <a href="/students" class="dash-card">📋 View Students</a>
+        <a href="/rooms" class="dash-card">🛏️ Room Status</a>
+        <a href="/add_notice" class="dash-card">📢 Add Notice</a>
+        <a href="/notices" class="dash-card">📄 View Notices</a>
+        <a href="/create_poll" class="dash-card">🍽️ Create Poll</a>
+        <a href="/vote" class="dash-card">🗳️ Vote Page</a>
+        <a href="/result" class="dash-card">📊 Poll Result</a>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>

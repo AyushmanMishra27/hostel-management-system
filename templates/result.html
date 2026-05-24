@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Poll Result</h1>
+
+    <p>{{ poll[1] }} - Votes: {{ poll[5] }}</p>
+    <p>{{ poll[2] }} - Votes: {{ poll[6] }}</p>
+    <p>{{ poll[3] }} - Votes: {{ poll[7] }}</p>
+    <p>{{ poll[4] }} - Votes: {{ poll[8] }}</p>
+
+    {% if winners|length == 1 %}
+        <h2 style="color:green;">Final Dish: {{ winners[0] }}</h2>
+    {% else %}
+        <h2 style="color:red;">
+            Tie between:
+            {% for w in winners %}
+                {{ w }}{% if not loop.last %}, {% endif %}
+            {% endfor %}
+        </h2>
+    {% endif %}
+
+</div>
+
+<footer>
+    <p>© Hostel Management System</p>
+</footer>
+
+</body>
+</html>
